@@ -1,55 +1,49 @@
-# Fake-News-Identification-using-NLP-Techniques
-This is a simple Fake News Detection system built using Natural Language Processing (NLP) and Machine Learning. The model can classify a news statement as real or fake based on patterns learned from the training data.
+Fake News Identification using NLP
 
-## How it Works
-- Text data is converted into numerical form using TF-IDF
-- A Naive Bayes model is trained on the dataset
-- The model predicts whether the news is real or fake
+A binary text classification system built with Python, Scikit-learn, and TF-IDF vectorization to classify news statements as real or fake.
 
----
+How It Works
 
-## Technologies Used
-- Python
-- Scikit-learn
-- Pandas
-- TF-IDF Vectorizer
+1. Text Vectorization: Converts raw news headlines/statements into numerical TF-IDF features using TfidfVectorizer.
+2. Classification: Trains a Multinomial Naive Bayes (MultinomialNB) classifier on labeled news samples.
+3. Prediction: Evaluates custom user-entered statements via the command line and outputs whether the statement is classified as real or fake.
 
----
+Tech Stack
 
-## How to Run
+• Language: Python 3.x
+• Libraries: Scikit-learn, Pandas
 
-1. Install dependencies:
-   pip install -r requirements.txt
+Project Structure
 
-2. Run the project:
-   python main.py
+Show Code
+Download diagram SVG
+(Note: If you have a CSV dataset file in this folder, add it to the list above.)
 
-3. Enter your own news text to test
+Setup & Usage
 
----
+1. Install the required libraries:bash
+pip install -r requirements.txt
+Use code with caution.
+2. Run the script:bash
+python main.py
+Use code with caution.
+3. Enter a news headline or statement when prompted to see the prediction.
 
-## Example
+Sample Output
 
-Input: "Scientists discovered new planet"  
-Output: real  
+text
+Input: "Scientists discovered new planet"
+Output: real
 
-Input: "Aliens landed in my backyard"  
-Output: fake  
+Input: "Aliens landed in my backyard"
+Output: fake
+Use code with caution.
 
----
+Planned Enhancements
 
-## What I Learned
-- Text preprocessing using NLP
-- TF-IDF vectorization
-- Machine learning classification
+• Train on a larger benchmark dataset (such as WELFake or LIAR) and report precision/recall metrics.
+• Add text preprocessing (stopword removal and lemmatization) and a simple Streamlit/FastAPI web interface.
 
----
+Author
 
-## Future Improvements
-- Use a larger dataset
-- Improve model accuracy
-- Add web interface
-
-
-
-
+Harish Bachhu
